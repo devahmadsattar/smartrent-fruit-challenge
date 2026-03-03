@@ -1,0 +1,43 @@
+{
+  "info": {
+    "name": "SmartRent Full Stack Interview Challenge",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Fruits",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/fruit"
+      }
+    },
+    {
+      "name": "Filter by Color",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/fruit?color=red"
+      }
+    },
+    {
+      "name": "Filter by In Season",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/fruit?in_season=true"
+      }
+    },
+    {
+      "name": "Filter by Color and In Season",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/fruit?color=red&in_season=true"
+      }
+    },
+    {
+      "name": "Search by Name",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/fruit?name=app"
+      }
+    }
+  ]
+}

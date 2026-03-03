@@ -1,0 +1,17 @@
+[
+  { "name": "Apple", "color": "red", "in_season": true },
+  { "name": "Banana", "color": "yellow", "in_season": true },
+  { "name": "Strawberry", "color": "red", "in_season": false },
+  { "name": "Mango", "color": "orange", "in_season": true },
+  { "name": "Blueberry", "color": "blue", "in_season": false },
+  { "name": "Grape", "color": "purple", "in_season": true },
+  { "name": "Kiwi", "color": "green", "in_season": false },
+  { "name": "Watermelon", "color": "green", "in_season": true },
+  { "name": "Orange", "color": "orange", "in_season": true },
+  { "name": "Pineapple", "color": "yellow", "in_season": false },
+  { "name": "Cherry", "color": "red", "in_season": true },
+  { "name": "Lemon", "color": "yellow", "in_season": true },
+  { "name": "Plum", "color": "purple", "in_season": false },
+  { "name": "Peach", "color": "orange", "in_season": true },
+  { "name": "Lime", "color": "green", "in_season": true }
+]
